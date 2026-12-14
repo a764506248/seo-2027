@@ -218,7 +218,7 @@ Vue 3 + TypeScript + Vite，Cloudflare Workers + D1，边缘 SSR 做 SEO，私�
 
 ## 在 X 上找我
 
-边做，边写，边出海。复盘、踩坑和进展都会发在 X：
+边做产品，边写复盘，边出海。复盘、踩坑和进展都会发在 X：
 
 👉 [@jinxinlr](https://x.com/jinxinlr) · [x.com/jinxinlr](https://x.com/jinxinlr)
 
