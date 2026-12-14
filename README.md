@@ -216,3 +216,12 @@ AI 两分钟写好，推到 Cloudflare 秒级部署，全站流量监控就位�
 
 Vue 3 + TypeScript + Vite，Cloudflare Workers + D1，边缘 SSR 做 SEO，私密礼物房 noindex 保护孩子隐私。
 
+## 在 X 上找我
+
+边做，边写，边出海。复盘、踩坑和进展都会发在 X：
+
+👉 [@jinxinlr](https://x.com/jinxinlr) · [x.com/jinxinlr](https://x.com/jinxinlr)
+
+X 头图（1500×500，可直接上传）：[images/x-banner.png](images/x-banner.png) ｜ 可编辑源文件：[x-banner-source.html](x-banner-source.html)
+
+
