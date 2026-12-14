@@ -206,3 +206,13 @@ AI 两分钟写好，推到 Cloudflare 秒级部署，全站流量监控就位�
 
 ---
 
+## 我的新网站
+
+**ChristmasGiftBox** — 30 秒给孩子做一个在线圣诞礼物盒，免登录、不收邮箱。
+
+挑一个包装主题，塞进最多 3 个能在浏览器里玩的小玩具，写张贺卡，生成一条私密链接发给家人。还有 24 天降临日历、虚拟雪花球、音乐盒和儿童小游戏。
+
+👉 [christmasgiftbox.org](https://christmasgiftbox.org/)
+
+Vue 3 + TypeScript + Vite，Cloudflare Workers + D1，边缘 SSR 做 SEO，私密礼物房 noindex 保护孩子隐私。
+
